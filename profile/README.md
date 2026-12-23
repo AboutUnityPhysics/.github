@@ -19,6 +19,10 @@
 
 [AboutUnityVehicles/Randomation-Vehicle-Physics](https://github.com/AboutUnityVehicles/Randomation-Vehicle-Physics)
 
+## 角色移动
+
+- [GorillaLocomotion](https://github.com/AboutUnityPhysics/GorillaLocomotion) · 角色移动与碰撞
+
 ## 相关专题
 
 [Unity 总目录与通用组件](https://github.com/AboutUnity)
