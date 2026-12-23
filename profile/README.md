@@ -17,7 +17,7 @@
 
 ## 相关项目
 
-[CarByUnity/Randomation-Vehicle-Physics](https://github.com/CarByUnity/Randomation-Vehicle-Physics)
+[AboutUnityVehicles/Randomation-Vehicle-Physics](https://github.com/AboutUnityVehicles/Randomation-Vehicle-Physics)
 
 ## 相关专题
 
