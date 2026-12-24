@@ -17,6 +17,9 @@
 
 ## 角色控制与运行时操作
 
+- [OpenKCC](https://github.com/AboutUnityPhysics/OpenKCC) 提供 Unity 运动学角色控制器。
+
+
 [SuperCharacterController](https://github.com/AboutUnityPhysics/SuperCharacterController) · [Unity3DRuntimeTransformGizmo](https://github.com/AboutUnityEditor/Unity3DRuntimeTransformGizmo)
 
 ## 相关项目
